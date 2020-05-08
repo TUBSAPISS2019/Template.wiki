@@ -1,7 +1,7 @@
-﻿> Die Anleitung kann als pdf-Dokument erstellt werden.
-> Auf dieser Seite kann der Link zur Anleitung eingefügt werden (Die Anleitung muss sich entweder im Projekt-Wiki oder im Projekt-Code-Repo befinden).
+﻿> Hier kann die Anleitung erstellt werden.
 > 
 > alternativ:
-> 
-> Hier die Anleitung erstellen.
+>
+> Die Anleitung kann als pdf-Dokument erstellt werden.
+> Auf dieser Seite muss dann der Link zur Anleitung eingefügt werden. Das PDF-Dokument muss sich im Projekt-Code-Repo befinden.
 
