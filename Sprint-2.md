@@ -1,1 +1,1 @@
-# Analog zu Sprint 1
+# Struktur und Format analog zu Sprint 1
