@@ -2,7 +2,7 @@
 
 > Die unten angegebenen Abhängigkeiten beschreiben Aufgaben, die
 > abgeschlossen sein müssen, damit die zugeteilte Aufgabe begonnen
-> werden kann.
+> werden kann. Wenn keine Abhängigkeiten bestehen, muss auch dies protokolliert werden.
 > 
 > **Aufgabennummerierung:**   A.`Userstory`.`Zielkriterium`.`Aufgabennummer`
 ### Anwesende Gruppenmitglieder 
