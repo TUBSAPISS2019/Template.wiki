@@ -32,6 +32,14 @@
 ***
 
 # Sprintabschluss-Meeting  ([Datum])
+> Bei abgeschlossenen Aufgaben, Zielkriterien und User-Stories muss die Revisionsnummer angegeben werden, mit der die Aufgabe, das Zielkriterium oder die User-Story abgeschlossen wurde.
+> 
+> Wenn ein Zielkriterium im aktuellen Sprint abgeschlossen wurde, können die diesem Zielkriterium zugeordneten Aufgaben weggelassen werden. Ist das Zielkriterium nicht abgeschlossen muss der Status der einzelnen Aufgaben hier aufgeführt werden. Im folgenden Sprint kann bei bereits abgeschlossenen Zielkriterien die Revisionsnummer weggelassen werden.
+> 
+> Der Projektstatus muss immer alle User-Stories und Zielkriterien umfassen.
+> 
+> Im Sprintabschluss müssen alle geplanten Aufgaben repräsentiert sein - entweder die Aufgabe direkt oder durch das abgeschlossene dazugehörige Zielkriterium.
+
 ### Anwesende Gruppenmitglieder 
  1. [Vorname Nachname]
  2. [Vorname Nachname]
@@ -39,21 +47,29 @@
  4. [Vorname Nachname]
 
 ## Projektstatus
-### User-Story 1 - [abgeschlossen]
+### User-Story 1 - [in Bearbeitung]
 * **[Z.1.1]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.2]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.3]:** [abgeschlossen] ([Revisionsnummer])
-* **[Z.1.4]:** [abgeschlossen] ([Revisionsnummer])
+* **[Z.1.2]:** [nicht begonnen]
+* **[Z.1.3]:** [nicht begonnen]
+* **[Z.1.4]:** [nicht begonnen]
 
 ### User-Story 2 - [in Bearbeitung]
-* **[A2.1.1]:** [abgeschlossen] 
-* **[A2.1.2]:** [in Bearbeitung] 
-* **[A2.1.3]:** [nicht begonnen] 
+* **[Z.2.1]:** [in Bearbeitung]
+  * **[A2.1.1]:** [abgeschlossen] ([Revisionsnummer])
+  * **[A2.1.2]:** [in Bearbeitung] 
+  * **[A2.1.3]:** [nicht begonnen] 
+* **[Z.2.2]:** [nicht begonnen]
+* **[Z.2.3]:** [nicht begonnen]
+* **[Z.2.4]:** [nicht begonnen]
 * [...]
 
-### User-Story 3 - [in Bearbeitung]
-* **[Z.3.1]:** [abgeschlossen] ([Revisionsnummer])
-* **[A3.2.1]**: [in Bearbeitung]
+### ...
+
+### Weitere Aufgaben
+* **[A0.0.1]:** [abgeschlossen] ([Revisionsnummer]) 
+* **[A0.0.2]:** [in Bearbeitung] 
+* **[A0.0.3]:** [nicht begonnen] 
 * [...]
+
 ## Retrospektive
 [Bewertung der Sprintplanung und Zusammenarbeit]
