@@ -56,4 +56,4 @@
 * **[A3.2.1]**: [in Bearbeitung]
 * [...]
 ## Retrospektive
-[Bewertung der Sprintplanung - Richtwert: 500-1000 Zeichen]
+[Bewertung der Sprintplanung und Zusammenarbeit]
